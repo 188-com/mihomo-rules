@@ -1,6 +1,7 @@
 
 payload:
-  #  Cola Emby线路
+  #  Cola Emby主线路
+  - 'emby.misaka.si'
   # 美国SJC三网优化．白名单
   - 'emby-sjc.misaka.si'
   # 日本东京三网优化．白名单
@@ -19,4 +20,26 @@ payload:
 
   # 宸澄Emby，白名单线路
   - 'ccmedia.wybcs.work'
+
+
+  # 乐蛙
+  - 'eb.atrct.cn'
+  - 'emby.taotu.ink'
+
+
+  # 冰镇🍉
+  - 'v.chilledmelon.com'
+  - 'cf.697758.xyz'
+  - 'us.chilledmelon.com'
+  - 'us.697758.xyz'
+  
+
+
+  # 这只猫🐱
+  - 'vipdc.covh.eu.org'
+
+
+  # 随时跑路
+  - 'emby.kingemby.com'
+    
   
