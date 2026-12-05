@@ -13,6 +13,9 @@ payload:
   - '+.10086.cn'
 
 
+  #观澜
+  - 'og.998899.dpdns.org'
+
   # 乐观Emby，白名单线路
   - 'xyemby.kingba.com'
   - 'c167-obsdaz-ykj-01.obs.dualstack.cidc-rp-2006.joint.cmecloud.cn'
