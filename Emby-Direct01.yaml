@@ -12,10 +12,6 @@ payload:
   - '+.139.com'
   - '+.10086.cn'
 
-
-  #观澜
-  - 'og.998899.dpdns.org'
-
   # 乐观Emby，白名单线路
   - 'xyemby.kingba.com'
   - 'c167-obsdaz-ykj-01.obs.dualstack.cidc-rp-2006.joint.cmecloud.cn'
@@ -28,13 +24,6 @@ payload:
   # 乐蛙
   - 'eb.atrct.cn'
   - 'emby.taotu.ink'
-
-
-  # 冰镇🍉
-  - 'v.chilledmelon.com'
-  - 'cf.697758.xyz'
-  - 'us.chilledmelon.com'
-  - 'us.697758.xyz'
   
 
 
