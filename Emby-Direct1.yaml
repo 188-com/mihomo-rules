@@ -1,5 +1,16 @@
 
 payload:
+  # 观澜
+  - 'emby.guanlan.org'
+
+  
+  # 冰镇🍉
+  - 'us.chilledmelon.com'
+  - 'v.chilledmelon.com'
+  - 'cf.697758.xyz'
+  - 'us.697758.xyz'
+
+  
   #  Cola Emby主线路
   - 'emby.misaka.si'
   # 美国SJC三网优化．白名单
@@ -11,6 +22,7 @@ payload:
   # 中国移动相关服务直连
   - '+.139.com'
   - '+.10086.cn'
+
 
   # 乐观Emby，白名单线路
   - 'xyemby.kingba.com'
@@ -25,7 +37,6 @@ payload:
   - 'eb.atrct.cn'
   - 'emby.taotu.ink'
   
-
 
   # 这只猫🐱
   - 'vipdc.covh.eu.org'
